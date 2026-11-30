@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "export"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+itch = { path = "../itch" }
+lob = { path = "../lob" }
+flate2 = "1.0"
